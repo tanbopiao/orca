@@ -1,0 +1,8 @@
+# orca（协作 fork）
+
+> 协作 fork of stablyai/orca: Orca — multi-agent orchestration（多智能体编排）。
+
+## 说明
+
+- 产品能力与文档归属上游 stablyai/orca。
+- 本仓文档：[AGENTS.md](AGENTS.md)（协作口径）、[docs/EVIDENCE.md](docs/EVIDENCE.md)（证据口径）。

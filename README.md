@@ -338,3 +338,7 @@ Windows code signing sponsored/provided by [SignPath.io](https://signpath.io), c
 ## License
 
 Orca is free and open source under the [MIT License](LICENSE).
+
+---
+
+> **Agent 一键接入**：本仓为 stablyai/orca 的协作 fork，产品能力与接入方法以上游官方文档为准；本仓协作口径见 [AGENTS.md](AGENTS.md)，证据口径见 [docs/EVIDENCE.md](docs/EVIDENCE.md)。
